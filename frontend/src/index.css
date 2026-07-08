@@ -1,0 +1,200 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family: 'Inter', sans-serif;
+
+  --bg: #FDF4F5;
+  --bg2: #F8EDEE;
+  --card: rgba(255,255,255,.72);
+
+  --primary: #B91C1C;
+  --primary-dark: #991B1B;
+  --accent: #E11D48;
+
+  --text: #1F2937;
+  --border: #F3D5D8;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --bg: #14090A;
+  --bg2: #1E1113;
+  --card: rgba(30,17,19,.72);
+
+  --primary: #DC2626;
+  --primary-dark: #B91C1C;
+  --accent: #FB7185;
+
+  --text: #F8FAFC;
+  --border: #47252B;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+
+  background:
+      radial-gradient(circle at top left,
+      rgba(220,38,38,.08),
+      transparent 28%),
+
+      radial-gradient(circle at bottom right,
+      rgba(225,29,72,.06),
+      transparent 30%),
+
+      var(--bg);
+
+  transition: .35s;
+}
+
+body,
+input,
+button,
+textarea,
+select {
+  font-family: 'Inter', sans-serif;
+}
+
+/* -------------------- BUTTONS -------------------- */
+
+button{
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+}
+
+/* -------------------- GLASS CARD -------------------- */
+
+.glass-card{
+
+    background:var(--card);
+
+    backdrop-filter:blur(22px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:
+    0 20px 45px rgba(127,29,29,.10);
+
+}
+
+/* -------------------- INPUTS -------------------- */
+
+input,
+textarea,
+select{
+
+    transition:.3s;
+
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+
+    outline:none;
+
+    border-color:var(--primary)!important;
+
+    box-shadow:
+    0 0 0 5px rgba(220,38,38,.12);
+
+}
+
+/* -------------------- CARD HOVER -------------------- */
+
+.hover-card{
+
+    transition:.35s;
+
+}
+
+.hover-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 20px 45px rgba(127,29,29,.15);
+
+}
+
+/* -------------------- GLOW BUTTON -------------------- */
+
+.glow-button:hover{
+
+    box-shadow:
+    0 0 35px rgba(220,38,38,.25);
+
+}
+
+/* -------------------- SCROLLBAR -------------------- */
+
+::-webkit-scrollbar{
+
+    width:9px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#B91C1C;
+
+    border-radius:40px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#991B1B;
+
+}
+
+/* -------------------- TEXT SELECTION -------------------- */
+
+::selection{
+
+    background:#B91C1C;
+
+    color:white;
+
+}
+
+/* -------------------- ANIMATION -------------------- */
+
+.fade-up{
+
+    animation:fadeUp .45s ease;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
